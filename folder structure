@@ -1,0 +1,14 @@
+student-management/
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   │   ├── student-list/
+│   │   │   ├── student-form/
+│   │   │   └── login/   (if implementing auth)
+│   │   ├── services/
+│   │   ├── models/
+│   │   ├── app-routing.module.ts
+│   │   └── app.module.ts
+├── angular.json
+├── package.json
+└── README.md
